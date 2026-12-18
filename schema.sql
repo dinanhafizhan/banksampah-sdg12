@@ -1,6 +1,3 @@
--- Skema Tabel & Keamanan RLS untuk Studi Kasus SDG 12: Bank Sampah Pribadi
--- Tabel: setoran_sampah
-
 begin;
 
 create table if not exists public.setoran_sampah (
